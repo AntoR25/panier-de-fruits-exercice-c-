@@ -9,11 +9,11 @@ Petit programme en C# qui permet de gérer un panier de fruits à l’aide d’u
 - Rechercher un fruit
 - Quitter le programme via le menu
 
+## Utilisation
 Avec le compilateur C#
 csc Marche.cs
 ./Marche.exe
 
-## Utilisation
 ### Avec .NET
 ```bash
 dotnet new console -n MarcheApp
